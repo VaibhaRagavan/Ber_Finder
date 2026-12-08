@@ -7,7 +7,6 @@ import time
 import pandas as pd
 from pathlib import Path
 import joblib,os
-from xgboost import XGBClassifier
 import src.config as c
 
 MAE_LOW,MAE_HIGH=0,1000
