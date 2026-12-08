@@ -36,3 +36,4 @@ All XGBoost rows use the same train/test split (seed 45), the same cleaning (BER
 | 23 | `XGBR_SHR`| shw+space heating | 0.8862 | 31.06 | 19.20 | 0.4236 | 0.8004 | 769 | 19.8 |
 | 24 | `XGBR_HSC`| SHR+heat control cat|0.9010 | 28.09 | 16.65 | 0.4589 | 0.8407 | 945 | 23.43 |
 | 25 | `XGBR_base3`| drop solar hotwater heating| 0.8990 |  28.6477 | 17.32 | 0.4489 | 0.8327 | 728 | 19.21 |
+| 26 | `XGBR_final_model`| after pipeline setup for tranformations| 0.8990 |  28.6150 | 17.30 | 0.4502 | 0.8335 | 841 | 21.92 |
