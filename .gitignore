@@ -18,3 +18,4 @@ __pycache__/
 *.env
 *.pem
 *.key
+!models/XGBR_final_model.pkl
