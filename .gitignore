@@ -1,0 +1,20 @@
+# Data (keep only the small sample)
+dataset/*
+!dataset/ber_first1000.xlsx
+
+# Trained models (regenerate from the code)
+models/*.pkl
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+*.env
+*.pem
+*.key
