@@ -28,3 +28,28 @@ WALL_GROUP_MAP={
     "Other": "Other",
     "Unknown": "Unknown"
 }
+FUEL_GROUP={
+    "Anthracite": "Solid Fuel & Biomass",
+    "Biodiesel from renewable sourc": "Renewable Source",
+    "Bioethanol from renewable sour": "Renewable Source",
+    "Bottled LPG": "LPG", 
+    "Bulk LPG (propane or butane)": "LPG", 
+    "Electricity": "Electricity", 
+    "Electricity - Off-peak Night-R": "Electricity", 
+    "Electricity - On-peak Night-Ra": "Electricity", 
+    "Electricity - Standard Domesti": "Electricity", 
+    "Heating Oil": "Heating oil", 
+    "House Coal": "Solid Fuel & Biomass", 
+    "Mains Gas": "Mains Gas", 
+    "Manufactured Smokeless Fuel": "Solid Fuel & Biomass", 
+    "Peat Briquettes": "Solid Fuel & Biomass", 
+    "Sod Peat": "Solid Fuel & Biomass", 
+    "Solid Multi-Fuel": "Solid Fuel & Biomass", 
+    "Unknown": "Unknown", 
+    "Wood Chips": "Solid Fuel & Biomass", 
+    "Wood Logs": "Solid Fuel & Biomass", 
+    "Wood Pellets (bulk supply for": "Solid Fuel & Biomass",
+    "Wood Pellets (in bags for seco": "Solid Fuel & Biomass"
+    }
+
+

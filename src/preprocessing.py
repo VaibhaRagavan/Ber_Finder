@@ -12,10 +12,13 @@ def clean_data(df):
     df=df.copy()
     bad_data=(df["Year_of_Construction"] >2026) & (df["TypeofRating"]!= "Provisional")
     df=df[~bad_data]
+    b_data=(df["MainWaterHeatingFuel"]=="None")
+    df=df[~b_data]
     bad_targets=(df["BerRating"]<c.BER_MIN) | (df["BerRating"]>c.BER_MAX)
     df=df[~bad_targets]
     df=df.dropna(subset=["BerRating"])
     return df 
+
 def clean_cols(df):
     df=df.copy()
     for col in ["MainSpaceHeatingFuel", "MainWaterHeatingFuel"]:
@@ -65,7 +68,7 @@ def add_features(df):
     df=uv_roof(df)
     df=uv_wall(df)
     df=wall_group(df)
-    
+    df=fuel_col(df)
     return df
 
 def uv_window(df):
@@ -103,6 +106,10 @@ def wall_group(df):
     df.drop(columns=["FirstWallType_Description"], inplace=True)
     return df
 
-
+def fuel_col(df):
+    df=df.copy()
+    df["MainSpaceHeatingFuel"]=df["MainSpaceHeatingFuel"].map(c.FUEL_GROUP)
+    df["MainWaterHeatingFuel"]=df["MainWaterHeatingFuel"].map(c.FUEL_GROUP)
+    return df
 
 
