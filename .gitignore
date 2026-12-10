@@ -9,7 +9,7 @@ models/*.pkl
 __pycache__/
 .ipynb_checkpoints/
 .venv/
-notebooks/01_data_check.ipynb
+
 # macOS
 .DS_Store
 
@@ -19,3 +19,4 @@ notebooks/01_data_check.ipynb
 *.pem
 *.key
 !models/XGBR_final_model.pkl
+notebooks/01_data_check.ipynb
