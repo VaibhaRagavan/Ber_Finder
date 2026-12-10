@@ -9,7 +9,7 @@ models/*.pkl
 __pycache__/
 .ipynb_checkpoints/
 .venv/
-
+notebooks/01_data_check.ipynb
 # macOS
 .DS_Store
 
