@@ -47,7 +47,7 @@ Estimates a home's Building Energy Rating (BER) from details a homeowner can pro
 
 The final model leaves out solar hot water, which the 0.901 run included.
 
-[Full model log](results/model_log.md)
+[Full model log](results/model_logs.md)
 
 ## Results
 
