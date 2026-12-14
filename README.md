@@ -79,5 +79,8 @@ RESULTS/       result tables and graphs
 SRC/           config, data loading, preprocessing, evaluation, inference
 check.py       checks inference matches the pipeline
 check_swap.py  check by swaping the test data
+app.py         gradio app 
+names_values   values stored for the app
+requirement.t
 ```
 
