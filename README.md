@@ -34,16 +34,20 @@ Estimates a home's Building Energy Rating (BER) from details a homeowner can pro
 
 | Stage | R² |
 |---|---|
-| Random Forest baseline | 0.585 |
-| XGBoost, same features | 0.642 |
-| + ventilation and related columns | 0.721 |
-| + label cleaning* | 0.760 |
-| + window U-value | 0.807 |
+| Random Forest baseline | 0.594 |
+| XGBoost, same features | 0.628 |
+| Cleaned data, 11 columns* | 0.760 |
+| + floor area and window U-value | 0.807 |
 | + roof U-value | 0.856 |
-| + wall U-value | 0.870 |
-| Final model (with heating controls and renewables) | 0.899 |
+| + wall U-value | 0.867 |
+| + heating controls and renewables | 0.901 |
+| Final model | 0.899 |
 
 \*Cleaning also changed the test set, so this step is not a like-for-like gain.
+
+The final model leaves out solar hot water, which the 0.901 run included.
+
+[Full model log](RESULTS/model_log.md)
 
 ## Results
 
@@ -72,15 +76,16 @@ Users can answer "I don't know". I tested this by hiding known values on test ro
 ## Project structure
 
 ```
-DATASET_BER/   data (sample data included in the repo)
-MODELS/        saved models
-NOTEBOOKS/     data checks and training
-RESULTS/       result tables and graphs
-SRC/           config, data loading, preprocessing, evaluation, inference
-check.py       checks inference matches the pipeline
-check_swap.py  check by swaping the test data
-app.py         gradio app 
-names_values   values stored for the app
-requirement.t
+DATASET_BER/       data (sample data included in the repo)
+MODELS/            saved models
+NOTEBOOKS/         data checks and training
+RESULTS/           result tables and graphs
+SRC/               config, data loading, preprocessing, evaluation, inference
+check.py           checks inference matches the pipeline
+check_swap.py      check by swapping the test set datas
+app.py             gradio app
+names_values.py    values for the app
+requirements.txt   requirements
+
 ```
 
