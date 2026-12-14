@@ -62,11 +62,11 @@ def is_blank(value):
 
 def to_number(name,value):
     if is_blank(value):
-        return ValueError(f"{name}: an answer is required")
+        raise ValueError(f"{name}: an answer is required")
     try:
         return float(value)
     except(ValueError,TypeError):
-        return  ValueError(f"{name}: '{value}' is not a number")
+        raise  ValueError(f"{name}: '{value}' is not a number")
 
 ##Check the text
 def check_text(input,defaulted):
@@ -176,12 +176,4 @@ def predict_ber(answers):
             "defaulted": defaulted}
 
 if __name__ == "__main__":
-    example = {
-        "CountyName": "Dublin 9", "DwellingTypeDescr": "Ground-floor apartment",
-        "Year_of_Construction": 2005, "GroundFloorArea(sq m)": 60, "NoStoreys": 1,
-        "MainSpaceHeatingFuel": "Electricity", "MainWaterHeatingFuel": "Electricity",
-        "SHRenewableResources": 2, "NoOfChimneys": 0, "NoOfFansAndVents": 1,
-        "HeatSystemControlCat": 2, "UndergroundHeating": "NO",
-        "UVWindow": 5, "UVRoof": 0, "UVWall": 5, "WallGroup": "Filled Cavity",
-    }
-    print(predict_ber(example))
+    print(allowed_values)

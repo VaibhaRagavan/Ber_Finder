@@ -30,7 +30,7 @@ def evaluate_reg(name,Y_true,Y_pred,train_time):
     }
 
 ##Processing the .
-def processing(evaluator,name,model,X_train_fit,Y_train_fit,X_val,Y_val,X_test,Y_test,clip=None,overwrite=False):
+def processing(evaluator,name,model,X_train_fit,Y_train_fit,X_val,Y_val,X_test,Y_test,clip=None,overwrite=True):
     model_path = Path(c.MODEL_DIR) / f"{name}.pkl"
     if model_path.exists() and not overwrite:
         raise FileExistsError(f"{model_path.name} already exists. Use a new name or overwrite=True.")

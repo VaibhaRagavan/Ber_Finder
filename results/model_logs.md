@@ -37,3 +37,4 @@ All XGBoost rows use the same train/test split (seed 45), the same cleaning (BER
 | 24 | `XGBR_HSC`| SHR+heat control cat|0.9010 | 28.09 | 16.65 | 0.4589 | 0.8407 | 945 | 23.43 |
 | 25 | `XGBR_base3`| drop solar hotwater heating| 0.8990 |  28.6477 | 17.32 | 0.4489 | 0.8327 | 728 | 19.21 |
 | 26 | `XGBR_final_model`| after pipeline setup for tranformations and group fuel | 0.8993 |  28.6011 | 17.23 | 0.4503 | 0.8335 | 797 | 23.9 |
+| 27 | `XGBR_final_model`| Updated band ranges  | 0.8993 |  28.6011 | 17.23 | 0.655 | 0.9579 | 797 | 23.9 |
