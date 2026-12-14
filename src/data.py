@@ -12,9 +12,10 @@ cols=[
     
     ]
 
-Band_Limits=[25, 50, 75, 100, 125, 150, 175, 200, 225, 260, 300, 340, 380, 450]
-Band_Names=["A1","A2","A3","B1","B2","B3","C1","C2","C3","D1","D2","E1","E2","F","G"]
-
+#Band_Limits=[25, 50, 75, 100, 125, 150, 175, 200, 225, 260, 300, 340, 380, 450]
+#Band_Names=["A1","A2","A3","B1","B2","B3","C1","C2","C3","D1","D2","E1","E2","F","G"]
+Band_Limits=[42,75,150,225,275,325,375]
+Band_Names=["A0","A","B","C","D","E","F","G"]
 def load_data(path):
     df = pd.read_csv(path ,sep="\t",encoding="latin-1",
     dtype=str,
