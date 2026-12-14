@@ -1,4 +1,4 @@
-DATA_PATH= "/Users/vaibha/Desktop/BERPublicSearch/dataset/BERPublicsearch.txt"
+DATA_PATH= "./dataset/BERPublicsearch.txt"
 BER_MIN= -50
 BER_MAX= 1500
 SEED= 47
