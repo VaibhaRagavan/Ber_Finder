@@ -30,7 +30,7 @@ Estimates a home's Building Energy Rating (BER) from details a homeowner can pro
 
 ## Progress
 
-![R² at each stage](RESULTS/progress.png)
+![R² at each stage](results/progress.png)
 
 | Stage | R² |
 |---|---|
@@ -47,7 +47,7 @@ Estimates a home's Building Energy Rating (BER) from details a homeowner can pro
 
 The final model leaves out solar hot water, which the 0.901 run included.
 
-[Full model log](RESULTS/model_log.md)
+[Full model log](results/model_log.md)
 
 ## Results
 
