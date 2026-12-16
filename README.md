@@ -4,7 +4,8 @@ Estimates a home's Building Energy Rating (BER) from details a homeowner can pro
 
 > This is an estimate from a machine learning model, not an official BER assessment.
 
-**Live demo:** https://huggingface.co/spaces/Va24/Ber_calculator
+**Live demo:** https://huggingface.co/spaces/Va24/Ber_calculator.
+
 **Model card:** https://huggingface.co/Va24/ber-finder-xgboost
 
 ## Data
