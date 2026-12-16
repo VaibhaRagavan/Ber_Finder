@@ -38,6 +38,7 @@ Unless noted in the row, XGBoost runs use the same train/test split (seed 45), t
 | 24 | `XGBR_HSC` | SHR + heat control category | 0.9010 | 28.09 | 16.65 | 0.4589 | 0.8407 | 945 | 23.43 |
 | 25 | `XGBR_base3` | dropped solar hot water | 0.8990 | 28.65 | 17.32 | 0.4489 | 0.8327 | 728 | 19.21 |
 | 26 | `XGBR_final_model` | cleaning and grouped fuels moved into the pipeline | 0.8993 | 28.60 | 17.23 | 0.4503 | 0.8335 | 797 | 23.9 |
+| 27 | `XGBR_final_model` | New band limits applied | 0.8994 | 28.60 | 17.23 | 0.4503 | 0.8335 | 797 | 23.9 |
 
 ## Notes
 
